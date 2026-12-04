@@ -2,6 +2,7 @@
 
 | CVE | Product | Vulnerability |
 | :--- | :--- | :--- |
+| [CVE-2026-145191](CVE-2026-145191.md) | ChronoFrame 1.0.2 | Unauthenticated disclosure of a GitHub OAuth client secret |
 | [CVE-2026-130594](CVE-2026-130594.md) | scalar-ninja 0.3.1 | XSS through an unescaped API reference title |
 | [CVE-2026-130593](CVE-2026-130593.md) | scalar-ninja 0.3.1 | XSS through OpenAPI content in an inline script |
 | [CVE-2026-130077](CVE-2026-130077.md) | crw-server 0.44.3 | SSRF through a caller-supplied proxy destination |
