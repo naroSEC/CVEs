@@ -2,6 +2,8 @@
 
 | CVE | Product | Vulnerability |
 | :--- | :--- | :--- |
+| [CVE-2026-145259](CVE-2026-145259.md) | Gitea Mirror 3.52.0–3.53.0 | Account takeover through unverified SSO domain linking |
+| [CVE-2026-145257](CVE-2026-145257.md) | Mealie 3.30.0 | HTML injection in invitation emails |
 | [CVE-2026-145191](CVE-2026-145191.md) | ChronoFrame 1.0.2 | Unauthenticated disclosure of a GitHub OAuth client secret |
 | [CVE-2026-130594](CVE-2026-130594.md) | scalar-ninja 0.3.1 | XSS through an unescaped API reference title |
 | [CVE-2026-130593](CVE-2026-130593.md) | scalar-ninja 0.3.1 | XSS through OpenAPI content in an inline script |
